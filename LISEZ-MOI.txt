@@ -1,0 +1,5 @@
+V7.2.4 — scanner intégré dans la page principale, sans iframe ni atelier V6.2. Données fictives uniquement. DEMO / demo. Lancer python3.14 -m http.server 8000 --bind 127.0.0.1 depuis ce dossier. Ouvrir http://127.0.0.1:8000/index.html. Choisir mission et fiche, attendre le chargement automatique du scanner, ou importer une photo et placer les quatre repères. Vérifier les réponses puis enregistrer. Les données V7.2 restent accessibles si même origine. Authentification et synchronisation non sécurisées/non distantes.
+
+Premier chargement en ligne recommandé. En cas d’échec, bouton Réessayer le chargement. La caméra nécessite toujours une autorisation. Préparer le mode hors connexion et tester réellement hors ligne.
+
+V7.2.4 : correction de la résolution des promesses OpenCV (objet intermédiaire), message de demande caméra, choix automatique de la caméra par le navigateur. Tester sur le port 8004. Tests Node simulés : module thenable prêt, chargement partagé, échec réseau. Caméra physique et OpenCV réel non testés.
